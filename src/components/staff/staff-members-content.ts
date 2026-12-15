@@ -150,6 +150,18 @@ export const staffMembers2025: StaffMember[] = [
     group: "member",
   },
   {
+    slug: "nguyen-ngoc-khanh-chi-2025",
+    name: "Nguyễn Ngọc Khánh Chi",
+    role: "Local organizer",
+    bio: "...",
+    image: "/images/team/2025/nguyen-ngoc-khanh-chi.jpg",
+    profileSummary: "Cử nhân chuyên ngành hoá học (Biochemistry), Davidson College",
+    highlights: [],
+    quote: "",
+    links: [{ label: "LinkedIn", href: "https://www.linkedin.com/in/kchinguyen/" },],
+    group: "member",
+  },
+  {
     slug: "vu-phan-khanh-2025",
     name: "Vũ Phan Khánh",
     role: "Trợ Giảng (Teaching Assistant)",
